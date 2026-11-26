@@ -8,10 +8,11 @@ function Skills() {
           <ul>
             <li>HTML5</li>
             <li>CSS3 (Flexbox, Grid, Responsive)</li>
-            <li>JavaScript (bases)</li>
+            <li>JavaScript</li>
             <li>Git & GitHub</li>
-            <li>SEO de base</li>
-            <li>Accessibilité (bases + Lighthouse)</li>
+            <li>SEO (balises meta, structure sémantique)</li>
+            <li>Accessibilité (Lighthouse + WaveWeb)</li>
+            <li>React.js (Hooks, composants, state)</li>
           </ul>
         </article>
         <article className="card">

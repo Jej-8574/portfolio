@@ -2,7 +2,7 @@ function Header() {
   return (
     <header className="site-header">
       <nav className="container nav">
-        <h1 className="logo">Portfolio</h1>
+        <p className="logo">Portfolio</p>
         <ul className="nav-links">
           <li>
             <a href="#about">À propos</a>
